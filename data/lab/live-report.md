@@ -1,4 +1,4 @@
-# TrexStocks model lab, live evidence (2026-11-30)
+# TrexStocks model lab, live evidence (2026-12-01)
 
 Research only; nothing here is shown on the site. Alternatives were pre-declared on Sep 24, 2026 (see the analysis doc, "Model lab"). Small samples mean little: wait for at least 20 graded pick days before reading anything into Swing results.
 
@@ -6,11 +6,11 @@ Research only; nothing here is shown on the site. Alternatives were pre-declared
 
 | Variant | Pick days | Picks | Graded (5d) | Avg 5d vs index | Beat index | Worked | Failed | Avg worst dip (10d) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| main | 46 | 450 | 400 | -0.34% | 50% | 24% | 49% | -8.37% |
-| S1_pullbacksOnly | 46 | 423 | 372 | -0.15% | 50% | 26% | 47% | -8.16% |
+| main | 47 | 460 | 410 | -0.25% | 50% | 24% | 50% | -8.57% |
+| S1_pullbacksOnly | 47 | 433 | 382 | -0.09% | 50% | 26% | 47% | -8.13% |
 | S2_supportiveOnly | 0 | 0 | 0 | -- | -- | -- | -- | -- |
-| S3_calmerFirst | 46 | 447 | 395 | -0.06% | 56% | 27% | 46% | -7.34% |
-| S4_deeperDips | 46 | 423 | 373 | -0.24% | 48% | 26% | 47% | -8.31% |
+| S3_calmerFirst | 47 | 457 | 405 | -0.07% | 56% | 26% | 47% | -7.57% |
+| S4_deeperDips | 47 | 433 | 383 | -0.15% | 48% | 25% | 48% | -8.33% |
 
 ## Factor monitor: next-20-day return vs the average stock, by factor group
 
