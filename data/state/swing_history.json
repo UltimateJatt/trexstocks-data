@@ -67733,6 +67733,11 @@
     "return": -0.7685,
     "bench": -0.0487,
     "excess": -0.7198
+   },
+   "20d": {
+    "return": -0.7594,
+    "bench": -0.0668,
+    "excess": -0.6927
    }
   },
   "entryDate": "2026-11-12",
@@ -68788,6 +68793,11 @@
     "return": -0.7685,
     "bench": -0.0487,
     "excess": -0.7198
+   },
+   "20d": {
+    "return": -0.7594,
+    "bench": -0.0668,
+    "excess": -0.6927
    }
   },
   "entryDate": "2026-11-12",
@@ -69419,6 +69429,11 @@
     "return": -0.1019,
     "bench": -0.0419,
     "excess": -0.0599
+   },
+   "20d": {
+    "return": -0.1288,
+    "bench": -0.0723,
+    "excess": -0.0565
    }
   },
   "entryDate": "2026-11-13",
@@ -69467,6 +69482,11 @@
     "return": -0.0852,
     "bench": -0.0419,
     "excess": -0.0433
+   },
+   "20d": {
+    "return": -0.0912,
+    "bench": -0.0723,
+    "excess": -0.0189
    }
   },
   "entryDate": "2026-11-13",
@@ -69515,6 +69535,11 @@
     "return": -0.0556,
     "bench": -0.0419,
     "excess": -0.0136
+   },
+   "20d": {
+    "return": -0.0787,
+    "bench": -0.0723,
+    "excess": -0.0064
    }
   },
   "entryDate": "2026-11-13",
@@ -69563,6 +69588,11 @@
     "return": -0.1175,
     "bench": -0.0419,
     "excess": -0.0756
+   },
+   "20d": {
+    "return": -0.0967,
+    "bench": -0.0723,
+    "excess": -0.0244
    }
   },
   "entryDate": "2026-11-13",
@@ -69611,6 +69641,11 @@
     "return": 0.2435,
     "bench": -0.0419,
     "excess": 0.2855
+   },
+   "20d": {
+    "return": 0.2046,
+    "bench": -0.0723,
+    "excess": 0.2769
    }
   },
   "entryDate": "2026-11-13",
@@ -69659,6 +69694,11 @@
     "return": -0.0181,
     "bench": -0.0419,
     "excess": 0.0238
+   },
+   "20d": {
+    "return": 0.0016,
+    "bench": -0.0723,
+    "excess": 0.0739
    }
   },
   "entryDate": "2026-11-13",
@@ -69707,6 +69747,11 @@
     "return": -0.0874,
     "bench": -0.0419,
     "excess": -0.0454
+   },
+   "20d": {
+    "return": -0.1444,
+    "bench": -0.0723,
+    "excess": -0.0721
    }
   },
   "entryDate": "2026-11-13",
@@ -69803,6 +69848,11 @@
     "return": -0.0582,
     "bench": -0.0419,
     "excess": -0.0163
+   },
+   "20d": {
+    "return": -0.1254,
+    "bench": -0.0723,
+    "excess": -0.0531
    }
   },
   "entryDate": "2026-11-13",
@@ -69851,6 +69901,11 @@
     "return": -0.1019,
     "bench": -0.0419,
     "excess": -0.0599
+   },
+   "20d": {
+    "return": -0.1288,
+    "bench": -0.0723,
+    "excess": -0.0565
    }
   },
   "entryDate": "2026-11-13",
@@ -69899,6 +69954,11 @@
     "return": -0.0852,
     "bench": -0.0419,
     "excess": -0.0433
+   },
+   "20d": {
+    "return": -0.0912,
+    "bench": -0.0723,
+    "excess": -0.0189
    }
   },
   "entryDate": "2026-11-13",
@@ -69947,6 +70007,11 @@
     "return": -0.0556,
     "bench": -0.0419,
     "excess": -0.0136
+   },
+   "20d": {
+    "return": -0.0787,
+    "bench": -0.0723,
+    "excess": -0.0064
    }
   },
   "entryDate": "2026-11-13",
@@ -69995,6 +70060,11 @@
     "return": 0.1812,
     "bench": -0.0419,
     "excess": 0.2231
+   },
+   "20d": {
+    "return": -0.0544,
+    "bench": -0.0723,
+    "excess": 0.0179
    }
   },
   "entryDate": "2026-11-13",
@@ -70043,6 +70113,11 @@
     "return": -0.0874,
     "bench": -0.0419,
     "excess": -0.0454
+   },
+   "20d": {
+    "return": -0.1444,
+    "bench": -0.0723,
+    "excess": -0.0721
    }
   },
   "entryDate": "2026-11-13",
@@ -70091,6 +70166,11 @@
     "return": -0.0404,
     "bench": -0.0419,
     "excess": 0.0016
+   },
+   "20d": {
+    "return": 0.0309,
+    "bench": -0.0723,
+    "excess": 0.1032
    }
   },
   "entryDate": "2026-11-13",
@@ -70139,6 +70219,11 @@
     "return": -0.0948,
     "bench": -0.0419,
     "excess": -0.0529
+   },
+   "20d": {
+    "return": -0.0968,
+    "bench": -0.0723,
+    "excess": -0.0245
    }
   },
   "entryDate": "2026-11-13",
@@ -70187,6 +70272,11 @@
     "return": -0.0582,
     "bench": -0.0419,
     "excess": -0.0163
+   },
+   "20d": {
+    "return": -0.1254,
+    "bench": -0.0723,
+    "excess": -0.0531
    }
   },
   "entryDate": "2026-11-13",
@@ -70235,6 +70325,11 @@
     "return": 0.0248,
     "bench": -0.0419,
     "excess": 0.0667
+   },
+   "20d": {
+    "return": 0.0205,
+    "bench": -0.0723,
+    "excess": 0.0928
    }
   },
   "entryDate": "2026-11-13",
@@ -70283,6 +70378,11 @@
     "return": -0.0003,
     "bench": -0.0419,
     "excess": 0.0416
+   },
+   "20d": {
+    "return": 0.0592,
+    "bench": -0.0723,
+    "excess": 0.1315
    }
   },
   "entryDate": "2026-11-13",
@@ -70331,6 +70431,11 @@
     "return": -0.1019,
     "bench": -0.0419,
     "excess": -0.0599
+   },
+   "20d": {
+    "return": -0.1288,
+    "bench": -0.0723,
+    "excess": -0.0565
    }
   },
   "entryDate": "2026-11-13",
@@ -70379,6 +70484,11 @@
     "return": -0.0874,
     "bench": -0.0419,
     "excess": -0.0454
+   },
+   "20d": {
+    "return": -0.1444,
+    "bench": -0.0723,
+    "excess": -0.0721
    }
   },
   "entryDate": "2026-11-13",
@@ -70427,6 +70537,11 @@
     "return": -0.0852,
     "bench": -0.0419,
     "excess": -0.0433
+   },
+   "20d": {
+    "return": -0.0912,
+    "bench": -0.0723,
+    "excess": -0.0189
    }
   },
   "entryDate": "2026-11-13",
@@ -70475,6 +70590,11 @@
     "return": -0.0636,
     "bench": -0.0419,
     "excess": -0.0217
+   },
+   "20d": {
+    "return": -0.1347,
+    "bench": -0.0723,
+    "excess": -0.0624
    }
   },
   "entryDate": "2026-11-13",
@@ -70523,6 +70643,11 @@
     "return": -0.0582,
     "bench": -0.0419,
     "excess": -0.0163
+   },
+   "20d": {
+    "return": -0.1254,
+    "bench": -0.0723,
+    "excess": -0.0531
    }
   },
   "entryDate": "2026-11-13",
@@ -70571,6 +70696,11 @@
     "return": -0.0556,
     "bench": -0.0419,
     "excess": -0.0136
+   },
+   "20d": {
+    "return": -0.0787,
+    "bench": -0.0723,
+    "excess": -0.0064
    }
   },
   "entryDate": "2026-11-13",
@@ -70667,6 +70797,11 @@
     "return": -0.1175,
     "bench": -0.0419,
     "excess": -0.0756
+   },
+   "20d": {
+    "return": -0.0967,
+    "bench": -0.0723,
+    "excess": -0.0244
    }
   },
   "entryDate": "2026-11-13",
@@ -70715,6 +70850,11 @@
     "return": -0.0181,
     "bench": -0.0419,
     "excess": 0.0238
+   },
+   "20d": {
+    "return": 0.0016,
+    "bench": -0.0723,
+    "excess": 0.0739
    }
   },
   "entryDate": "2026-11-13",
@@ -70763,6 +70903,11 @@
     "return": -0.1019,
     "bench": -0.0419,
     "excess": -0.0599
+   },
+   "20d": {
+    "return": -0.1288,
+    "bench": -0.0723,
+    "excess": -0.0565
    }
   },
   "entryDate": "2026-11-13",
@@ -70811,6 +70956,11 @@
     "return": -0.0404,
     "bench": -0.0419,
     "excess": 0.0016
+   },
+   "20d": {
+    "return": 0.0309,
+    "bench": -0.0723,
+    "excess": 0.1032
    }
   },
   "entryDate": "2026-11-13",
@@ -70859,6 +71009,11 @@
     "return": 0.1365,
     "bench": -0.0419,
     "excess": 0.1784
+   },
+   "20d": {
+    "return": 0.2718,
+    "bench": -0.0723,
+    "excess": 0.3441
    }
   },
   "entryDate": "2026-11-13",
@@ -70907,6 +71062,11 @@
     "return": 0.2435,
     "bench": -0.0419,
     "excess": 0.2855
+   },
+   "20d": {
+    "return": 0.2046,
+    "bench": -0.0723,
+    "excess": 0.2769
    }
   },
   "entryDate": "2026-11-13",
@@ -70955,6 +71115,11 @@
     "return": -0.0852,
     "bench": -0.0419,
     "excess": -0.0433
+   },
+   "20d": {
+    "return": -0.0912,
+    "bench": -0.0723,
+    "excess": -0.0189
    }
   },
   "entryDate": "2026-11-13",
@@ -71003,6 +71168,11 @@
     "return": -0.0556,
     "bench": -0.0419,
     "excess": -0.0136
+   },
+   "20d": {
+    "return": -0.0787,
+    "bench": -0.0723,
+    "excess": -0.0064
    }
   },
   "entryDate": "2026-11-13",
@@ -71051,6 +71221,11 @@
     "return": -0.0874,
     "bench": -0.0419,
     "excess": -0.0454
+   },
+   "20d": {
+    "return": -0.1444,
+    "bench": -0.0723,
+    "excess": -0.0721
    }
   },
   "entryDate": "2026-11-13",
@@ -71099,6 +71274,11 @@
     "return": -0.0582,
     "bench": -0.0419,
     "excess": -0.0163
+   },
+   "20d": {
+    "return": -0.1254,
+    "bench": -0.0723,
+    "excess": -0.0531
    }
   },
   "entryDate": "2026-11-13",
@@ -71147,6 +71327,11 @@
     "return": 0.0248,
     "bench": -0.0419,
     "excess": 0.0667
+   },
+   "20d": {
+    "return": 0.0205,
+    "bench": -0.0723,
+    "excess": 0.0928
    }
   },
   "entryDate": "2026-11-13",
@@ -71536,6 +71721,11 @@
     "return": -0.0857,
     "bench": -0.0326,
     "excess": -0.053
+   },
+   "20d": {
+    "return": -0.131,
+    "bench": -0.0362,
+    "excess": -0.0948
    }
   },
   "entryDate": "2026-11-16",
@@ -71632,6 +71822,11 @@
     "return": -0.0423,
     "bench": -0.0326,
     "excess": -0.0096
+   },
+   "20d": {
+    "return": -0.1421,
+    "bench": -0.0362,
+    "excess": -0.1059
    }
   },
   "entryDate": "2026-11-16",
@@ -71680,6 +71875,11 @@
     "return": -0.0142,
     "bench": -0.0326,
     "excess": 0.0185
+   },
+   "20d": {
+    "return": 0.0479,
+    "bench": -0.0362,
+    "excess": 0.0841
    }
   },
   "entryDate": "2026-11-16",
@@ -71920,6 +72120,11 @@
     "return": -0.0857,
     "bench": -0.0326,
     "excess": -0.053
+   },
+   "20d": {
+    "return": -0.131,
+    "bench": -0.0362,
+    "excess": -0.0948
    }
   },
   "entryDate": "2026-11-16",
@@ -72352,6 +72557,11 @@
     "return": -0.0857,
     "bench": -0.0326,
     "excess": -0.053
+   },
+   "20d": {
+    "return": -0.131,
+    "bench": -0.0362,
+    "excess": -0.0948
    }
   },
   "entryDate": "2026-11-16",
@@ -72592,6 +72802,11 @@
     "return": -0.0142,
     "bench": -0.0326,
     "excess": 0.0185
+   },
+   "20d": {
+    "return": 0.0479,
+    "bench": -0.0362,
+    "excess": 0.0841
    }
   },
   "entryDate": "2026-11-16",
@@ -72640,6 +72855,11 @@
     "return": -0.0423,
     "bench": -0.0326,
     "excess": -0.0096
+   },
+   "20d": {
+    "return": -0.1421,
+    "bench": -0.0362,
+    "excess": -0.1059
    }
   },
   "entryDate": "2026-11-16",
@@ -72928,6 +73148,11 @@
     "return": -0.0857,
     "bench": -0.0326,
     "excess": -0.053
+   },
+   "20d": {
+    "return": -0.131,
+    "bench": -0.0362,
+    "excess": -0.0948
    }
   },
   "entryDate": "2026-11-16",
@@ -88187,10 +88412,18 @@
     "return": 0.0159,
     "bench": -0.0043,
     "excess": 0.0201
+   },
+   "10d": {
+    "return": -0.0675,
+    "bench": -0.0358,
+    "excess": -0.0317
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 69.38
+  "entryOpen": 69.38,
+  "outcome": "Expired",
+  "mae": -0.0726,
+  "mfe": 0.0336
  },
  {
   "signalDate": "2026-11-27",
@@ -88227,10 +88460,18 @@
     "return": 0.0396,
     "bench": -0.0043,
     "excess": 0.0439
+   },
+   "10d": {
+    "return": -0.0062,
+    "bench": -0.0358,
+    "excess": 0.0295
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 53.0
+  "entryOpen": 53.0,
+  "outcome": "Expired",
+  "mae": -0.0612,
+  "mfe": 0.0445
  },
  {
   "signalDate": "2026-11-27",
@@ -88267,10 +88508,18 @@
     "return": 0.0241,
     "bench": -0.0043,
     "excess": 0.0283
+   },
+   "10d": {
+    "return": -0.0431,
+    "bench": -0.0358,
+    "excess": -0.0073
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 23.67
+  "entryOpen": 23.67,
+  "outcome": "Expired",
+  "mae": -0.064,
+  "mfe": 0.0359
  },
  {
   "signalDate": "2026-11-27",
@@ -88307,10 +88556,18 @@
     "return": -0.0439,
     "bench": -0.0043,
     "excess": -0.0397
+   },
+   "10d": {
+    "return": -0.2058,
+    "bench": -0.0358,
+    "excess": -0.17
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 27.99
+  "entryOpen": 27.99,
+  "outcome": "Failed",
+  "mae": -0.2086,
+  "mfe": 0.0282
  },
  {
   "signalDate": "2026-11-27",
@@ -88347,10 +88604,18 @@
     "return": 0.0555,
     "bench": -0.0043,
     "excess": 0.0598
+   },
+   "10d": {
+    "return": -0.0136,
+    "bench": -0.0358,
+    "excess": 0.0221
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 19.09
+  "entryOpen": 19.09,
+  "outcome": "Expired",
+  "mae": -0.0377,
+  "mfe": 0.0974
  },
  {
   "signalDate": "2026-11-27",
@@ -88387,10 +88652,18 @@
     "return": -0.0137,
     "bench": -0.0043,
     "excess": -0.0095
+   },
+   "10d": {
+    "return": -0.1119,
+    "bench": -0.0358,
+    "excess": -0.0761
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 110.04
+  "entryOpen": 110.04,
+  "outcome": "Failed",
+  "mae": -0.1166,
+  "mfe": 0.0303
  },
  {
   "signalDate": "2026-11-27",
@@ -88427,10 +88700,18 @@
     "return": -0.0244,
     "bench": -0.0043,
     "excess": -0.0202
+   },
+   "10d": {
+    "return": -0.098,
+    "bench": -0.0358,
+    "excess": -0.0623
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 79.46
+  "entryOpen": 79.46,
+  "outcome": "Failed",
+  "mae": -0.0988,
+  "mfe": 0.0151
  },
  {
   "signalDate": "2026-11-27",
@@ -88467,10 +88748,18 @@
     "return": -0.0062,
     "bench": -0.0043,
     "excess": -0.0019
+   },
+   "10d": {
+    "return": 0.032,
+    "bench": -0.0358,
+    "excess": 0.0678
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 39.01
+  "entryOpen": 39.01,
+  "outcome": "Expired",
+  "mae": -0.061,
+  "mfe": 0.0405
  },
  {
   "signalDate": "2026-11-27",
@@ -88507,10 +88796,18 @@
     "return": 0.0581,
     "bench": -0.0043,
     "excess": 0.0623
+   },
+   "10d": {
+    "return": 0.0182,
+    "bench": -0.0358,
+    "excess": 0.0539
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 33.59
+  "entryOpen": 33.59,
+  "outcome": "Worked",
+  "mae": -0.031,
+  "mfe": 0.1506
  },
  {
   "signalDate": "2026-11-27",
@@ -88547,10 +88844,18 @@
     "return": 0.0214,
     "bench": -0.0043,
     "excess": 0.0257
+   },
+   "10d": {
+    "return": 0.0346,
+    "bench": -0.0358,
+    "excess": 0.0703
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 127.3
+  "entryOpen": 127.3,
+  "outcome": "Worked",
+  "mae": -0.0057,
+  "mfe": 0.0518
  },
  {
   "signalDate": "2026-11-27",
@@ -88587,10 +88892,18 @@
     "return": 0.06,
     "bench": -0.0043,
     "excess": 0.0643
+   },
+   "10d": {
+    "return": 0.0273,
+    "bench": -0.0358,
+    "excess": 0.0631
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 112.0
+  "entryOpen": 112.0,
+  "outcome": "Failed",
+  "mae": -0.05,
+  "mfe": 0.1071
  },
  {
   "signalDate": "2026-11-27",
@@ -88627,10 +88940,18 @@
     "return": -0.0135,
     "bench": -0.0043,
     "excess": -0.0093
+   },
+   "10d": {
+    "return": -0.0093,
+    "bench": -0.0358,
+    "excess": 0.0264
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 293.52
+  "entryOpen": 293.52,
+  "outcome": "Expired",
+  "mae": -0.0346,
+  "mfe": 0.0057
  },
  {
   "signalDate": "2026-11-27",
@@ -88667,10 +88988,18 @@
     "return": 0.0555,
     "bench": -0.0043,
     "excess": 0.0598
+   },
+   "10d": {
+    "return": -0.0136,
+    "bench": -0.0358,
+    "excess": 0.0221
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 19.09
+  "entryOpen": 19.09,
+  "outcome": "Expired",
+  "mae": -0.0377,
+  "mfe": 0.0974
  },
  {
   "signalDate": "2026-11-27",
@@ -88707,10 +89036,18 @@
     "return": -0.0137,
     "bench": -0.0043,
     "excess": -0.0095
+   },
+   "10d": {
+    "return": -0.1119,
+    "bench": -0.0358,
+    "excess": -0.0761
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 110.04
+  "entryOpen": 110.04,
+  "outcome": "Failed",
+  "mae": -0.1166,
+  "mfe": 0.0303
  },
  {
   "signalDate": "2026-11-27",
@@ -88747,10 +89084,18 @@
     "return": -0.0244,
     "bench": -0.0043,
     "excess": -0.0202
+   },
+   "10d": {
+    "return": -0.098,
+    "bench": -0.0358,
+    "excess": -0.0623
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 79.46
+  "entryOpen": 79.46,
+  "outcome": "Failed",
+  "mae": -0.0988,
+  "mfe": 0.0151
  },
  {
   "signalDate": "2026-11-27",
@@ -88787,10 +89132,18 @@
     "return": -0.0062,
     "bench": -0.0043,
     "excess": -0.0019
+   },
+   "10d": {
+    "return": 0.032,
+    "bench": -0.0358,
+    "excess": 0.0678
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 39.01
+  "entryOpen": 39.01,
+  "outcome": "Expired",
+  "mae": -0.061,
+  "mfe": 0.0405
  },
  {
   "signalDate": "2026-11-27",
@@ -88827,10 +89180,18 @@
     "return": 0.0581,
     "bench": -0.0043,
     "excess": 0.0623
+   },
+   "10d": {
+    "return": 0.0182,
+    "bench": -0.0358,
+    "excess": 0.0539
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 33.59
+  "entryOpen": 33.59,
+  "outcome": "Worked",
+  "mae": -0.031,
+  "mfe": 0.1506
  },
  {
   "signalDate": "2026-11-27",
@@ -88867,10 +89228,18 @@
     "return": 0.0073,
     "bench": -0.0043,
     "excess": 0.0116
+   },
+   "10d": {
+    "return": -0.0227,
+    "bench": -0.0358,
+    "excess": 0.013
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 234.4
+  "entryOpen": 234.4,
+  "outcome": "Worked",
+  "mae": -0.0239,
+  "mfe": 0.0625
  },
  {
   "signalDate": "2026-11-27",
@@ -88907,10 +89276,18 @@
     "return": 0.0424,
     "bench": -0.0043,
     "excess": 0.0466
+   },
+   "10d": {
+    "return": 0.0188,
+    "bench": -0.0358,
+    "excess": 0.0546
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 12.75
+  "entryOpen": 12.75,
+  "outcome": "Expired",
+  "mae": -0.022,
+  "mfe": 0.0478
  },
  {
   "signalDate": "2026-11-27",
@@ -88947,10 +89324,18 @@
     "return": 0.0357,
     "bench": -0.0043,
     "excess": 0.0399
+   },
+   "10d": {
+    "return": 0.0398,
+    "bench": -0.0358,
+    "excess": 0.0756
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 318.27
+  "entryOpen": 318.27,
+  "outcome": "Worked",
+  "mae": -0.0109,
+  "mfe": 0.0865
  },
  {
   "signalDate": "2026-11-27",
@@ -88987,10 +89372,18 @@
     "return": 0.0159,
     "bench": -0.0043,
     "excess": 0.0201
+   },
+   "10d": {
+    "return": -0.0675,
+    "bench": -0.0358,
+    "excess": -0.0317
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 69.38
+  "entryOpen": 69.38,
+  "outcome": "Expired",
+  "mae": -0.0726,
+  "mfe": 0.0336
  },
  {
   "signalDate": "2026-11-27",
@@ -89027,10 +89420,18 @@
     "return": -0.0135,
     "bench": -0.0043,
     "excess": -0.0093
+   },
+   "10d": {
+    "return": -0.0093,
+    "bench": -0.0358,
+    "excess": 0.0264
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 293.52
+  "entryOpen": 293.52,
+  "outcome": "Expired",
+  "mae": -0.0346,
+  "mfe": 0.0057
  },
  {
   "signalDate": "2026-11-27",
@@ -89067,10 +89468,18 @@
     "return": 0.0241,
     "bench": -0.0043,
     "excess": 0.0283
+   },
+   "10d": {
+    "return": -0.0431,
+    "bench": -0.0358,
+    "excess": -0.0073
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 23.67
+  "entryOpen": 23.67,
+  "outcome": "Expired",
+  "mae": -0.064,
+  "mfe": 0.0359
  },
  {
   "signalDate": "2026-11-27",
@@ -89107,10 +89516,18 @@
     "return": -0.0244,
     "bench": -0.0043,
     "excess": -0.0202
+   },
+   "10d": {
+    "return": -0.098,
+    "bench": -0.0358,
+    "excess": -0.0623
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 79.46
+  "entryOpen": 79.46,
+  "outcome": "Failed",
+  "mae": -0.0988,
+  "mfe": 0.0151
  },
  {
   "signalDate": "2026-11-27",
@@ -89147,10 +89564,18 @@
     "return": 0.0214,
     "bench": -0.0043,
     "excess": 0.0257
+   },
+   "10d": {
+    "return": 0.0346,
+    "bench": -0.0358,
+    "excess": 0.0703
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 127.3
+  "entryOpen": 127.3,
+  "outcome": "Worked",
+  "mae": -0.0057,
+  "mfe": 0.0518
  },
  {
   "signalDate": "2026-11-27",
@@ -89187,10 +89612,18 @@
     "return": -0.0137,
     "bench": -0.0043,
     "excess": -0.0095
+   },
+   "10d": {
+    "return": -0.1119,
+    "bench": -0.0358,
+    "excess": -0.0761
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 110.04
+  "entryOpen": 110.04,
+  "outcome": "Failed",
+  "mae": -0.1166,
+  "mfe": 0.0303
  },
  {
   "signalDate": "2026-11-27",
@@ -89227,10 +89660,18 @@
     "return": -0.0062,
     "bench": -0.0043,
     "excess": -0.0019
+   },
+   "10d": {
+    "return": 0.032,
+    "bench": -0.0358,
+    "excess": 0.0678
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 39.01
+  "entryOpen": 39.01,
+  "outcome": "Expired",
+  "mae": -0.061,
+  "mfe": 0.0405
  },
  {
   "signalDate": "2026-11-27",
@@ -89267,10 +89708,18 @@
     "return": -0.0039,
     "bench": 0.0192,
     "excess": -0.0231
+   },
+   "10d": {
+    "return": -0.0058,
+    "bench": -0.0023,
+    "excess": -0.0036
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 229.27
+  "entryOpen": 229.27,
+  "outcome": "Expired",
+  "mae": -0.0247,
+  "mfe": 0.0186
  },
  {
   "signalDate": "2026-11-27",
@@ -89307,10 +89756,18 @@
     "return": -0.0077,
     "bench": -0.0043,
     "excess": -0.0034
+   },
+   "10d": {
+    "return": -0.0226,
+    "bench": -0.0358,
+    "excess": 0.0131
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 358.36
+  "entryOpen": 358.36,
+  "outcome": "Expired",
+  "mae": -0.0433,
+  "mfe": 0.0097
  },
  {
   "signalDate": "2026-11-27",
@@ -89347,10 +89804,18 @@
     "return": 0.0073,
     "bench": -0.0043,
     "excess": 0.0116
+   },
+   "10d": {
+    "return": -0.0227,
+    "bench": -0.0358,
+    "excess": 0.013
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 234.4
+  "entryOpen": 234.4,
+  "outcome": "Worked",
+  "mae": -0.0239,
+  "mfe": 0.0625
  },
  {
   "signalDate": "2026-11-27",
@@ -89387,10 +89852,18 @@
     "return": 0.06,
     "bench": -0.0043,
     "excess": 0.0643
+   },
+   "10d": {
+    "return": 0.0273,
+    "bench": -0.0358,
+    "excess": 0.0631
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 112.0
+  "entryOpen": 112.0,
+  "outcome": "Failed",
+  "mae": -0.05,
+  "mfe": 0.1071
  },
  {
   "signalDate": "2026-11-27",
@@ -89427,10 +89900,18 @@
     "return": 0.0555,
     "bench": -0.0043,
     "excess": 0.0598
+   },
+   "10d": {
+    "return": -0.0136,
+    "bench": -0.0358,
+    "excess": 0.0221
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 19.09
+  "entryOpen": 19.09,
+  "outcome": "Expired",
+  "mae": -0.0377,
+  "mfe": 0.0974
  },
  {
   "signalDate": "2026-11-27",
@@ -89467,10 +89948,18 @@
     "return": 0.0087,
     "bench": -0.0043,
     "excess": 0.0129
+   },
+   "10d": {
+    "return": -0.0159,
+    "bench": -0.0358,
+    "excess": 0.0199
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 1696.47
+  "entryOpen": 1696.47,
+  "outcome": "Expired",
+  "mae": -0.0236,
+  "mfe": 0.0311
  },
  {
   "signalDate": "2026-11-27",
@@ -89507,10 +89996,18 @@
     "return": -0.0244,
     "bench": -0.0043,
     "excess": -0.0202
+   },
+   "10d": {
+    "return": -0.098,
+    "bench": -0.0358,
+    "excess": -0.0623
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 79.46
+  "entryOpen": 79.46,
+  "outcome": "Failed",
+  "mae": -0.0988,
+  "mfe": 0.0151
  },
  {
   "signalDate": "2026-11-27",
@@ -89547,10 +90044,18 @@
     "return": -0.0137,
     "bench": -0.0043,
     "excess": -0.0095
+   },
+   "10d": {
+    "return": -0.1119,
+    "bench": -0.0358,
+    "excess": -0.0761
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 110.04
+  "entryOpen": 110.04,
+  "outcome": "Failed",
+  "mae": -0.1166,
+  "mfe": 0.0303
  },
  {
   "signalDate": "2026-11-27",
@@ -89587,10 +90092,18 @@
     "return": -0.0062,
     "bench": -0.0043,
     "excess": -0.0019
+   },
+   "10d": {
+    "return": 0.032,
+    "bench": -0.0358,
+    "excess": 0.0678
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 39.01
+  "entryOpen": 39.01,
+  "outcome": "Expired",
+  "mae": -0.061,
+  "mfe": 0.0405
  },
  {
   "signalDate": "2026-11-27",
@@ -89627,10 +90140,18 @@
     "return": 0.0581,
     "bench": -0.0043,
     "excess": 0.0623
+   },
+   "10d": {
+    "return": 0.0182,
+    "bench": -0.0358,
+    "excess": 0.0539
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 33.59
+  "entryOpen": 33.59,
+  "outcome": "Worked",
+  "mae": -0.031,
+  "mfe": 0.1506
  },
  {
   "signalDate": "2026-11-27",
@@ -89667,10 +90188,18 @@
     "return": 0.0073,
     "bench": -0.0043,
     "excess": 0.0116
+   },
+   "10d": {
+    "return": -0.0227,
+    "bench": -0.0358,
+    "excess": 0.013
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 234.4
+  "entryOpen": 234.4,
+  "outcome": "Worked",
+  "mae": -0.0239,
+  "mfe": 0.0625
  },
  {
   "signalDate": "2026-11-27",
@@ -89707,10 +90236,18 @@
     "return": 0.0424,
     "bench": -0.0043,
     "excess": 0.0466
+   },
+   "10d": {
+    "return": 0.0188,
+    "bench": -0.0358,
+    "excess": 0.0546
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 12.75
+  "entryOpen": 12.75,
+  "outcome": "Expired",
+  "mae": -0.022,
+  "mfe": 0.0478
  },
  {
   "signalDate": "2026-11-27",
@@ -89747,10 +90284,18 @@
     "return": 0.0357,
     "bench": -0.0043,
     "excess": 0.0399
+   },
+   "10d": {
+    "return": 0.0398,
+    "bench": -0.0358,
+    "excess": 0.0756
    }
   },
   "entryDate": "2026-11-30",
-  "entryOpen": 318.27
+  "entryOpen": 318.27,
+  "outcome": "Worked",
+  "mae": -0.0109,
+  "mfe": 0.0865
  },
  {
   "signalDate": "2026-11-30",
@@ -95942,6 +96487,11 @@
     "return": -0.1267,
     "bench": -0.0001,
     "excess": -0.1266
+   },
+   "5d": {
+    "return": -0.1407,
+    "bench": -0.0266,
+    "excess": -0.1142
    }
   },
   "entryDate": "2026-12-07",
@@ -95977,6 +96527,11 @@
     "return": -0.044,
     "bench": -0.0001,
     "excess": -0.0439
+   },
+   "5d": {
+    "return": -0.0941,
+    "bench": -0.0266,
+    "excess": -0.0675
    }
   },
   "entryDate": "2026-12-07",
@@ -96012,6 +96567,11 @@
     "return": -0.0971,
     "bench": -0.0001,
     "excess": -0.097
+   },
+   "5d": {
+    "return": -0.1023,
+    "bench": -0.0266,
+    "excess": -0.0757
    }
   },
   "entryDate": "2026-12-07",
@@ -96047,6 +96607,11 @@
     "return": -0.0388,
     "bench": -0.0001,
     "excess": -0.0386
+   },
+   "5d": {
+    "return": -0.066,
+    "bench": -0.0266,
+    "excess": -0.0394
    }
   },
   "entryDate": "2026-12-07",
@@ -96082,6 +96647,11 @@
     "return": -0.0086,
     "bench": 0.0063,
     "excess": -0.0149
+   },
+   "5d": {
+    "return": -0.0086,
+    "bench": -0.021,
+    "excess": 0.0124
    }
   },
   "entryDate": "2026-12-07",
@@ -96117,6 +96687,11 @@
     "return": -0.0311,
     "bench": -0.0001,
     "excess": -0.0309
+   },
+   "5d": {
+    "return": -0.1312,
+    "bench": -0.0266,
+    "excess": -0.1046
    }
   },
   "entryDate": "2026-12-07",
@@ -96152,6 +96727,11 @@
     "return": -0.0221,
     "bench": -0.0001,
     "excess": -0.022
+   },
+   "5d": {
+    "return": -0.0633,
+    "bench": -0.0266,
+    "excess": -0.0367
    }
   },
   "entryDate": "2026-12-07",
@@ -96187,6 +96767,11 @@
     "return": -0.0571,
     "bench": -0.0001,
     "excess": -0.057
+   },
+   "5d": {
+    "return": -0.0745,
+    "bench": -0.0266,
+    "excess": -0.0479
    }
   },
   "entryDate": "2026-12-07",
@@ -96222,6 +96807,11 @@
     "return": 0.0062,
     "bench": -0.0001,
     "excess": 0.0064
+   },
+   "5d": {
+    "return": -0.0179,
+    "bench": -0.0266,
+    "excess": 0.0087
    }
   },
   "entryDate": "2026-12-07",
@@ -96257,6 +96847,11 @@
     "return": -0.0221,
     "bench": -0.0001,
     "excess": -0.022
+   },
+   "5d": {
+    "return": -0.0633,
+    "bench": -0.0266,
+    "excess": -0.0367
    }
   },
   "entryDate": "2026-12-07",
@@ -96292,6 +96887,11 @@
     "return": -0.0381,
     "bench": -0.0001,
     "excess": -0.0379
+   },
+   "5d": {
+    "return": -0.1021,
+    "bench": -0.0266,
+    "excess": -0.0755
    }
   },
   "entryDate": "2026-12-07",
@@ -96327,6 +96927,11 @@
     "return": -0.044,
     "bench": -0.0001,
     "excess": -0.0439
+   },
+   "5d": {
+    "return": -0.0941,
+    "bench": -0.0266,
+    "excess": -0.0675
    }
   },
   "entryDate": "2026-12-07",
@@ -96362,6 +96967,11 @@
     "return": -0.0086,
     "bench": 0.0063,
     "excess": -0.0149
+   },
+   "5d": {
+    "return": -0.0086,
+    "bench": -0.021,
+    "excess": 0.0124
    }
   },
   "entryDate": "2026-12-07",
@@ -96397,6 +97007,11 @@
     "return": -0.1267,
     "bench": -0.0001,
     "excess": -0.1266
+   },
+   "5d": {
+    "return": -0.1407,
+    "bench": -0.0266,
+    "excess": -0.1142
    }
   },
   "entryDate": "2026-12-07",
@@ -96432,6 +97047,11 @@
     "return": -0.0388,
     "bench": -0.0001,
     "excess": -0.0386
+   },
+   "5d": {
+    "return": -0.066,
+    "bench": -0.0266,
+    "excess": -0.0394
    }
   },
   "entryDate": "2026-12-07",
@@ -96467,6 +97087,11 @@
     "return": -0.0971,
     "bench": -0.0001,
     "excess": -0.097
+   },
+   "5d": {
+    "return": -0.1023,
+    "bench": -0.0266,
+    "excess": -0.0757
    }
   },
   "entryDate": "2026-12-07",
@@ -96502,6 +97127,11 @@
     "return": -0.0221,
     "bench": -0.0001,
     "excess": -0.022
+   },
+   "5d": {
+    "return": -0.0633,
+    "bench": -0.0266,
+    "excess": -0.0367
    }
   },
   "entryDate": "2026-12-07",
@@ -96537,6 +97167,11 @@
     "return": -0.0315,
     "bench": -0.0001,
     "excess": -0.0314
+   },
+   "5d": {
+    "return": -0.0173,
+    "bench": -0.0266,
+    "excess": 0.0093
    }
   },
   "entryDate": "2026-12-07",
@@ -96572,6 +97207,11 @@
     "return": -0.0571,
     "bench": -0.0001,
     "excess": -0.057
+   },
+   "5d": {
+    "return": -0.0745,
+    "bench": -0.0266,
+    "excess": -0.0479
    }
   },
   "entryDate": "2026-12-07",
@@ -96607,6 +97247,11 @@
     "return": 0.0062,
     "bench": -0.0001,
     "excess": 0.0064
+   },
+   "5d": {
+    "return": -0.0179,
+    "bench": -0.0266,
+    "excess": 0.0087
    }
   },
   "entryDate": "2026-12-07",
@@ -96642,6 +97287,11 @@
     "return": -0.0221,
     "bench": -0.0001,
     "excess": -0.022
+   },
+   "5d": {
+    "return": -0.0633,
+    "bench": -0.0266,
+    "excess": -0.0367
    }
   },
   "entryDate": "2026-12-07",
@@ -96677,6 +97327,11 @@
     "return": -0.0381,
     "bench": -0.0001,
     "excess": -0.0379
+   },
+   "5d": {
+    "return": -0.1021,
+    "bench": -0.0266,
+    "excess": -0.0755
    }
   },
   "entryDate": "2026-12-07",
@@ -98107,6 +98762,11 @@
     "return": -0.0068,
     "bench": 0.0026,
     "excess": -0.0094
+   },
+   "3d": {
+    "return": -0.0059,
+    "bench": -0.0239,
+    "excess": 0.0181
    }
   },
   "entryDate": "2026-12-09",
@@ -98137,6 +98797,11 @@
     "return": 0.0622,
     "bench": 0.0026,
     "excess": 0.0596
+   },
+   "3d": {
+    "return": 0.0032,
+    "bench": -0.0239,
+    "excess": 0.0271
    }
   },
   "entryDate": "2026-12-09",
@@ -98167,6 +98832,11 @@
     "return": -0.0011,
     "bench": 0.0026,
     "excess": -0.0037
+   },
+   "3d": {
+    "return": -0.0189,
+    "bench": -0.0239,
+    "excess": 0.005
    }
   },
   "entryDate": "2026-12-09",
@@ -98197,6 +98867,11 @@
     "return": 0.0078,
     "bench": 0.0026,
     "excess": 0.0052
+   },
+   "3d": {
+    "return": 0.0074,
+    "bench": -0.0239,
+    "excess": 0.0314
    }
   },
   "entryDate": "2026-12-09",
@@ -98227,6 +98902,11 @@
     "return": -0.0142,
     "bench": 0.0026,
     "excess": -0.0168
+   },
+   "3d": {
+    "return": -0.0225,
+    "bench": -0.0239,
+    "excess": 0.0014
    }
   },
   "entryDate": "2026-12-09",
@@ -98257,6 +98937,11 @@
     "return": 0.0006,
     "bench": 0.0026,
     "excess": -0.0019
+   },
+   "3d": {
+    "return": -0.0125,
+    "bench": -0.0239,
+    "excess": 0.0114
    }
   },
   "entryDate": "2026-12-09",
@@ -98287,6 +98972,11 @@
     "return": 0.0146,
     "bench": 0.0026,
     "excess": 0.012
+   },
+   "3d": {
+    "return": -0.0311,
+    "bench": -0.0239,
+    "excess": -0.0072
    }
   },
   "entryDate": "2026-12-09",
@@ -98317,6 +99007,11 @@
     "return": -0.0021,
     "bench": 0.0026,
     "excess": -0.0046
+   },
+   "3d": {
+    "return": -0.0419,
+    "bench": -0.0239,
+    "excess": -0.018
    }
   },
   "entryDate": "2026-12-09",
@@ -98347,6 +99042,11 @@
     "return": -0.0425,
     "bench": 0.0026,
     "excess": -0.0451
+   },
+   "3d": {
+    "return": -0.0596,
+    "bench": -0.0239,
+    "excess": -0.0357
    }
   },
   "entryDate": "2026-12-09",
@@ -98377,6 +99077,11 @@
     "return": -0.0828,
     "bench": 0.0026,
     "excess": -0.0854
+   },
+   "3d": {
+    "return": -0.1261,
+    "bench": -0.0239,
+    "excess": -0.1022
    }
   },
   "entryDate": "2026-12-09",
@@ -98407,6 +99112,11 @@
     "return": -0.0068,
     "bench": 0.0026,
     "excess": -0.0094
+   },
+   "3d": {
+    "return": -0.0059,
+    "bench": -0.0239,
+    "excess": 0.0181
    }
   },
   "entryDate": "2026-12-09",
@@ -98437,6 +99147,11 @@
     "return": 0.0622,
     "bench": 0.0026,
     "excess": 0.0596
+   },
+   "3d": {
+    "return": 0.0032,
+    "bench": -0.0239,
+    "excess": 0.0271
    }
   },
   "entryDate": "2026-12-09",
@@ -98467,6 +99182,11 @@
     "return": -0.0011,
     "bench": 0.0026,
     "excess": -0.0037
+   },
+   "3d": {
+    "return": -0.0189,
+    "bench": -0.0239,
+    "excess": 0.005
    }
   },
   "entryDate": "2026-12-09",
@@ -98497,6 +99217,11 @@
     "return": -0.0142,
     "bench": 0.0026,
     "excess": -0.0168
+   },
+   "3d": {
+    "return": -0.0225,
+    "bench": -0.0239,
+    "excess": 0.0014
    }
   },
   "entryDate": "2026-12-09",
@@ -98527,6 +99252,11 @@
     "return": 0.0146,
     "bench": 0.0026,
     "excess": 0.012
+   },
+   "3d": {
+    "return": -0.0311,
+    "bench": -0.0239,
+    "excess": -0.0072
    }
   },
   "entryDate": "2026-12-09",
@@ -98557,6 +99287,11 @@
     "return": 0.0006,
     "bench": 0.0026,
     "excess": -0.0019
+   },
+   "3d": {
+    "return": -0.0125,
+    "bench": -0.0239,
+    "excess": 0.0114
    }
   },
   "entryDate": "2026-12-09",
@@ -98587,6 +99322,11 @@
     "return": 0.0071,
     "bench": 0.0026,
     "excess": 0.0045
+   },
+   "3d": {
+    "return": -0.052,
+    "bench": -0.0239,
+    "excess": -0.0281
    }
   },
   "entryDate": "2026-12-09",
@@ -98617,6 +99357,11 @@
     "return": 0.0714,
     "bench": 0.0026,
     "excess": 0.0688
+   },
+   "3d": {
+    "return": 0.1696,
+    "bench": -0.0239,
+    "excess": 0.1936
    }
   },
   "entryDate": "2026-12-09",
@@ -98647,6 +99392,11 @@
     "return": -0.0025,
     "bench": 0.0026,
     "excess": -0.0051
+   },
+   "3d": {
+    "return": -0.0445,
+    "bench": -0.0239,
+    "excess": -0.0205
    }
   },
   "entryDate": "2026-12-09",
@@ -98677,6 +99427,11 @@
     "return": -0.0197,
     "bench": 0.0026,
     "excess": -0.0223
+   },
+   "3d": {
+    "return": -0.0849,
+    "bench": -0.0239,
+    "excess": -0.061
    }
   },
   "entryDate": "2026-12-09",
@@ -98707,6 +99462,11 @@
     "return": -0.0142,
     "bench": 0.0026,
     "excess": -0.0168
+   },
+   "3d": {
+    "return": -0.0225,
+    "bench": -0.0239,
+    "excess": 0.0014
    }
   },
   "entryDate": "2026-12-09",
@@ -98737,6 +99497,11 @@
     "return": -0.0011,
     "bench": 0.0026,
     "excess": -0.0037
+   },
+   "3d": {
+    "return": -0.0189,
+    "bench": -0.0239,
+    "excess": 0.005
    }
   },
   "entryDate": "2026-12-09",
@@ -98767,6 +99532,11 @@
     "return": 0.0006,
     "bench": 0.0026,
     "excess": -0.0019
+   },
+   "3d": {
+    "return": -0.0125,
+    "bench": -0.0239,
+    "excess": 0.0114
    }
   },
   "entryDate": "2026-12-09",
@@ -98797,6 +99567,11 @@
     "return": -0.0068,
     "bench": 0.0026,
     "excess": -0.0094
+   },
+   "3d": {
+    "return": -0.0059,
+    "bench": -0.0239,
+    "excess": 0.0181
    }
   },
   "entryDate": "2026-12-09",
@@ -98827,6 +99602,11 @@
     "return": 0.0146,
     "bench": 0.0026,
     "excess": 0.012
+   },
+   "3d": {
+    "return": -0.0311,
+    "bench": -0.0239,
+    "excess": -0.0072
    }
   },
   "entryDate": "2026-12-09",
@@ -98857,6 +99637,11 @@
     "return": -0.0021,
     "bench": 0.0026,
     "excess": -0.0046
+   },
+   "3d": {
+    "return": -0.0419,
+    "bench": -0.0239,
+    "excess": -0.018
    }
   },
   "entryDate": "2026-12-09",
@@ -98887,6 +99672,11 @@
     "return": 0.0078,
     "bench": 0.0026,
     "excess": 0.0052
+   },
+   "3d": {
+    "return": 0.0074,
+    "bench": -0.0239,
+    "excess": 0.0314
    }
   },
   "entryDate": "2026-12-09",
@@ -98917,6 +99707,11 @@
     "return": 0.0071,
     "bench": 0.0026,
     "excess": 0.0045
+   },
+   "3d": {
+    "return": -0.052,
+    "bench": -0.0239,
+    "excess": -0.0281
    }
   },
   "entryDate": "2026-12-09",
@@ -98947,6 +99742,11 @@
     "return": -0.0828,
     "bench": 0.0026,
     "excess": -0.0854
+   },
+   "3d": {
+    "return": -0.1261,
+    "bench": -0.0239,
+    "excess": -0.1022
    }
   },
   "entryDate": "2026-12-09",
@@ -98977,6 +99777,11 @@
     "return": -0.0118,
     "bench": 0.0026,
     "excess": -0.0144
+   },
+   "3d": {
+    "return": 0.0027,
+    "bench": -0.0239,
+    "excess": 0.0267
    }
   },
   "entryDate": "2026-12-09",
@@ -99007,6 +99812,11 @@
     "return": -0.0068,
     "bench": 0.0026,
     "excess": -0.0094
+   },
+   "3d": {
+    "return": -0.0059,
+    "bench": -0.0239,
+    "excess": 0.0181
    }
   },
   "entryDate": "2026-12-09",
@@ -99037,6 +99847,11 @@
     "return": 0.0622,
     "bench": 0.0026,
     "excess": 0.0596
+   },
+   "3d": {
+    "return": 0.0032,
+    "bench": -0.0239,
+    "excess": 0.0271
    }
   },
   "entryDate": "2026-12-09",
@@ -99067,6 +99882,11 @@
     "return": -0.0011,
     "bench": 0.0026,
     "excess": -0.0037
+   },
+   "3d": {
+    "return": -0.0189,
+    "bench": -0.0239,
+    "excess": 0.005
    }
   },
   "entryDate": "2026-12-09",
@@ -99097,6 +99917,11 @@
     "return": -0.0142,
     "bench": 0.0026,
     "excess": -0.0168
+   },
+   "3d": {
+    "return": -0.0225,
+    "bench": -0.0239,
+    "excess": 0.0014
    }
   },
   "entryDate": "2026-12-09",
@@ -99127,6 +99952,11 @@
     "return": 0.0146,
     "bench": 0.0026,
     "excess": 0.012
+   },
+   "3d": {
+    "return": -0.0311,
+    "bench": -0.0239,
+    "excess": -0.0072
    }
   },
   "entryDate": "2026-12-09",
@@ -99157,6 +99987,11 @@
     "return": 0.0006,
     "bench": 0.0026,
     "excess": -0.0019
+   },
+   "3d": {
+    "return": -0.0125,
+    "bench": -0.0239,
+    "excess": 0.0114
    }
   },
   "entryDate": "2026-12-09",
@@ -99187,6 +100022,11 @@
     "return": 0.0714,
     "bench": 0.0026,
     "excess": 0.0688
+   },
+   "3d": {
+    "return": 0.1696,
+    "bench": -0.0239,
+    "excess": 0.1936
    }
   },
   "entryDate": "2026-12-09",
@@ -99217,6 +100057,11 @@
     "return": 0.0071,
     "bench": 0.0026,
     "excess": 0.0045
+   },
+   "3d": {
+    "return": -0.052,
+    "bench": -0.0239,
+    "excess": -0.0281
    }
   },
   "entryDate": "2026-12-09",
@@ -99247,6 +100092,11 @@
     "return": -0.0294,
     "bench": 0.0026,
     "excess": -0.032
+   },
+   "3d": {
+    "return": -0.0473,
+    "bench": -0.0239,
+    "excess": -0.0233
    }
   },
   "entryDate": "2026-12-09",
@@ -99277,6 +100127,11 @@
     "return": -0.0025,
     "bench": 0.0026,
     "excess": -0.0051
+   },
+   "3d": {
+    "return": -0.0445,
+    "bench": -0.0239,
+    "excess": -0.0205
    }
   },
   "entryDate": "2026-12-09",
@@ -100502,7 +101357,15 @@
   "atr": 0.5238,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0065,
+    "bench": 0.0043,
+    "excess": 0.0022
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 29.11
  },
  {
   "signalDate": "2026-12-10",
@@ -100524,7 +101387,15 @@
   "atr": 0.7084,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0132,
+    "bench": 0.0043,
+    "excess": 0.0089
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 17.38
  },
  {
   "signalDate": "2026-12-10",
@@ -100546,7 +101417,15 @@
   "atr": 0.5646,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.009,
+    "bench": -0.0011,
+    "excess": 0.0101
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 12.21
  },
  {
   "signalDate": "2026-12-10",
@@ -100568,7 +101447,15 @@
   "atr": 1.8056,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0144,
+    "bench": 0.0043,
+    "excess": -0.0187
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 46.58
  },
  {
   "signalDate": "2026-12-10",
@@ -100590,7 +101477,15 @@
   "atr": 8.0843,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0028,
+    "bench": 0.0043,
+    "excess": -0.0071
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 199.11
  },
  {
   "signalDate": "2026-12-10",
@@ -100612,7 +101507,15 @@
   "atr": 5.9888,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0039,
+    "bench": 0.0043,
+    "excess": -0.0004
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 114.51
  },
  {
   "signalDate": "2026-12-10",
@@ -100634,7 +101537,15 @@
   "atr": 4.9117,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0104,
+    "bench": 0.0043,
+    "excess": 0.0061
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 126.05
  },
  {
   "signalDate": "2026-12-10",
@@ -100656,7 +101567,15 @@
   "atr": 1.1784,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0114,
+    "bench": 0.0043,
+    "excess": -0.0157
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 23.66
  },
  {
   "signalDate": "2026-12-10",
@@ -100678,7 +101597,15 @@
   "atr": 2.4298,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0155,
+    "bench": 0.0043,
+    "excess": -0.0199
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 56.0
  },
  {
   "signalDate": "2026-12-10",
@@ -100700,7 +101627,15 @@
   "atr": 1.282,
   "model": "Swing Setups v1 (silent)",
   "variant": "main",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0132,
+    "bench": -0.0011,
+    "excess": -0.0121
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 58.39
  },
  {
   "signalDate": "2026-12-10",
@@ -100722,7 +101657,15 @@
   "atr": 0.5238,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0065,
+    "bench": 0.0043,
+    "excess": 0.0022
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 29.11
  },
  {
   "signalDate": "2026-12-10",
@@ -100744,7 +101687,15 @@
   "atr": 0.7084,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0132,
+    "bench": 0.0043,
+    "excess": 0.0089
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 17.38
  },
  {
   "signalDate": "2026-12-10",
@@ -100766,7 +101717,15 @@
   "atr": 0.5646,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.009,
+    "bench": -0.0011,
+    "excess": 0.0101
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 12.21
  },
  {
   "signalDate": "2026-12-10",
@@ -100788,7 +101747,15 @@
   "atr": 1.8056,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0144,
+    "bench": 0.0043,
+    "excess": -0.0187
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 46.58
  },
  {
   "signalDate": "2026-12-10",
@@ -100810,7 +101777,15 @@
   "atr": 8.0843,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0028,
+    "bench": 0.0043,
+    "excess": -0.0071
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 199.11
  },
  {
   "signalDate": "2026-12-10",
@@ -100832,7 +101807,15 @@
   "atr": 5.9888,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0039,
+    "bench": 0.0043,
+    "excess": -0.0004
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 114.51
  },
  {
   "signalDate": "2026-12-10",
@@ -100854,7 +101837,15 @@
   "atr": 1.0941,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0319,
+    "bench": 0.0043,
+    "excess": 0.0276
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 21.32
  },
  {
   "signalDate": "2026-12-10",
@@ -100876,7 +101867,15 @@
   "atr": 0.7794,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0038,
+    "bench": 0.0043,
+    "excess": -0.0005
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 13.1
  },
  {
   "signalDate": "2026-12-10",
@@ -100898,7 +101897,15 @@
   "atr": 2.6464,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0117,
+    "bench": 0.0043,
+    "excess": 0.0073
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 88.39
  },
  {
   "signalDate": "2026-12-10",
@@ -100920,7 +101927,15 @@
   "atr": 1.0122,
   "model": "Swing Setups v1 (silent)",
   "variant": "S1_pullbacksOnly",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0063,
+    "bench": 0.0043,
+    "excess": -0.0107
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 39.41
  },
  {
   "signalDate": "2026-12-10",
@@ -100942,7 +101957,15 @@
   "atr": 0.5238,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0065,
+    "bench": 0.0043,
+    "excess": 0.0022
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 29.11
  },
  {
   "signalDate": "2026-12-10",
@@ -100964,7 +101987,15 @@
   "atr": 0.312,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0121,
+    "bench": 0.0043,
+    "excess": -0.0164
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 14.89
  },
  {
   "signalDate": "2026-12-10",
@@ -100986,7 +102017,15 @@
   "atr": 7.8163,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0088,
+    "bench": 0.0043,
+    "excess": -0.0131
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 246.18
  },
  {
   "signalDate": "2026-12-10",
@@ -101008,7 +102047,15 @@
   "atr": 0.7084,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0132,
+    "bench": 0.0043,
+    "excess": 0.0089
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 17.38
  },
  {
   "signalDate": "2026-12-10",
@@ -101030,7 +102077,15 @@
   "atr": 2.6464,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0117,
+    "bench": 0.0043,
+    "excess": 0.0073
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 88.39
  },
  {
   "signalDate": "2026-12-10",
@@ -101052,7 +102107,15 @@
   "atr": 0.5646,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.009,
+    "bench": -0.0011,
+    "excess": 0.0101
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 12.21
  },
  {
   "signalDate": "2026-12-10",
@@ -101074,7 +102137,15 @@
   "atr": 4.9117,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0104,
+    "bench": 0.0043,
+    "excess": 0.0061
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 126.05
  },
  {
   "signalDate": "2026-12-10",
@@ -101096,7 +102167,15 @@
   "atr": 1.1784,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0114,
+    "bench": 0.0043,
+    "excess": -0.0157
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 23.66
  },
  {
   "signalDate": "2026-12-10",
@@ -101118,7 +102197,15 @@
   "atr": 2.4298,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0155,
+    "bench": 0.0043,
+    "excess": -0.0199
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 56.0
  },
  {
   "signalDate": "2026-12-10",
@@ -101140,7 +102227,15 @@
   "atr": 1.282,
   "model": "Swing Setups v1 (silent)",
   "variant": "S3_calmerFirst",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0132,
+    "bench": -0.0011,
+    "excess": -0.0121
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 58.39
  },
  {
   "signalDate": "2026-12-10",
@@ -101162,7 +102257,15 @@
   "atr": 0.7084,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0132,
+    "bench": 0.0043,
+    "excess": 0.0089
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 17.38
  },
  {
   "signalDate": "2026-12-10",
@@ -101184,7 +102287,15 @@
   "atr": 0.5238,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0065,
+    "bench": 0.0043,
+    "excess": 0.0022
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 29.11
  },
  {
   "signalDate": "2026-12-10",
@@ -101206,7 +102317,15 @@
   "atr": 1.8056,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0144,
+    "bench": 0.0043,
+    "excess": -0.0187
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 46.58
  },
  {
   "signalDate": "2026-12-10",
@@ -101228,7 +102347,15 @@
   "atr": 0.5646,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.009,
+    "bench": -0.0011,
+    "excess": 0.0101
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 12.21
  },
  {
   "signalDate": "2026-12-10",
@@ -101250,7 +102377,15 @@
   "atr": 1.0941,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0319,
+    "bench": 0.0043,
+    "excess": 0.0276
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 21.32
  },
  {
   "signalDate": "2026-12-10",
@@ -101272,7 +102407,15 @@
   "atr": 5.9888,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0039,
+    "bench": 0.0043,
+    "excess": -0.0004
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 114.51
  },
  {
   "signalDate": "2026-12-10",
@@ -101294,7 +102437,15 @@
   "atr": 8.0843,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": -0.0028,
+    "bench": 0.0043,
+    "excess": -0.0071
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 199.11
  },
  {
   "signalDate": "2026-12-10",
@@ -101316,7 +102467,15 @@
   "atr": 2.6464,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0117,
+    "bench": 0.0043,
+    "excess": 0.0073
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 88.39
  },
  {
   "signalDate": "2026-12-10",
@@ -101338,7 +102497,15 @@
   "atr": 0.7794,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
-  "results": {}
+  "results": {
+   "1d": {
+    "return": 0.0038,
+    "bench": 0.0043,
+    "excess": -0.0005
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 13.1
  },
  {
   "signalDate": "2026-12-10",
@@ -101358,6 +102525,894 @@
   ],
   "ceiling": 39.9,
   "atr": 1.0122,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {
+   "1d": {
+    "return": -0.0063,
+    "bench": 0.0043,
+    "excess": -0.0107
+   }
+  },
+  "entryDate": "2026-12-11",
+  "entryOpen": 39.41
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "BHC.TO",
+  "name": "Bausch Health Companies Inc.",
+  "pattern": "Pullback in uptrend",
+  "score": 83.0,
+  "trexScore": 71,
+  "sector": "Healthcare",
+  "currency": "CAD",
+  "marketCap": 4610965941.12,
+  "signalClose": 12.32,
+  "breakLevel": 11.73,
+  "setupArea": [
+   12.11,
+   12.65
+  ],
+  "ceiling": 12.51,
+  "atr": 0.5478,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "OSW",
+  "name": "OneSpaWorld Holdings Limited Common Shares",
+  "pattern": "Pullback in uptrend",
+  "score": 82.5,
+  "trexScore": 75,
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "marketCap": 3155306700.16,
+  "signalClose": 31.52,
+  "breakLevel": 29.88,
+  "setupArea": [
+   31.3,
+   32.21
+  ],
+  "ceiling": 32.82,
+  "atr": 0.9042,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "ELF",
+  "name": "e.l.f. Beauty Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 80.9,
+  "trexScore": 74,
+  "sector": "Consumer Defensive",
+  "currency": "USD",
+  "marketCap": 6799612349.52,
+  "signalClose": 114.96,
+  "breakLevel": 98.67,
+  "setupArea": [
+   112.42,
+   118.36
+  ],
+  "ceiling": 116.28,
+  "atr": 5.9489,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "AVPT",
+  "name": "AvePoint Inc. Class A Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 80.7,
+  "trexScore": 73,
+  "sector": "Technology",
+  "currency": "USD",
+  "marketCap": 3699450475.68,
+  "signalClose": 17.61,
+  "breakLevel": 15.44,
+  "setupArea": [
+   17.1,
+   17.81
+  ],
+  "ceiling": 19.29,
+  "atr": 0.7099,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "EXLS",
+  "name": "ExlService Holdings Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 79.8,
+  "trexScore": 73,
+  "sector": "Technology",
+  "currency": "USD",
+  "marketCap": 6672401346.75,
+  "signalClose": 44.25,
+  "breakLevel": 43.37,
+  "setupArea": [
+   43.57,
+   44.72
+  ],
+  "ceiling": 46.94,
+  "atr": 1.1446,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "XNCR",
+  "name": "Xencor Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 78.8,
+  "trexScore": 76,
+  "sector": "Healthcare",
+  "currency": "USD",
+  "marketCap": 2844754609.99,
+  "signalClose": 37.91,
+  "breakLevel": 36.51,
+  "setupArea": [
+   36.86,
+   39.0
+  ],
+  "ceiling": 43.29,
+  "atr": 2.1389,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "VAC",
+  "name": "Marriott Vacations Worldwide Corporation Common Stock",
+  "pattern": "Breakout",
+  "score": 78.3,
+  "trexScore": 66,
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "marketCap": 4383598490.88,
+  "signalClose": 127.36,
+  "breakLevel": 114.46,
+  "setupArea": [
+   120.45,
+   125.24
+  ],
+  "ceiling": 131.34,
+  "atr": 4.7866,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "PRCH",
+  "name": "Porch Group Inc. Common Stock",
+  "pattern": "Breakout",
+  "score": 74.0,
+  "trexScore": 60,
+  "sector": "Financial Services",
+  "currency": "USD",
+  "marketCap": 2674222626.42,
+  "signalClose": 23.39,
+  "breakLevel": 22.41,
+  "setupArea": [
+   22.95,
+   24.13
+  ],
+  "ceiling": null,
+  "atr": 1.1849,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "ULCC",
+  "name": "Frontier Group Holdings Inc. Common Stock",
+  "pattern": "Breakout",
+  "score": 71.7,
+  "trexScore": 62,
+  "sector": "Industrials",
+  "currency": "USD",
+  "marketCap": 2112928942.67,
+  "signalClose": 9.17,
+  "breakLevel": 8.58,
+  "setupArea": [
+   8.82,
+   9.44
+  ],
+  "ceiling": null,
+  "atr": 0.622,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "NWC.TO",
+  "name": "North West Company Inc.",
+  "pattern": "Breakout",
+  "score": 68.2,
+  "trexScore": 72,
+  "sector": "Consumer Defensive",
+  "currency": "CAD",
+  "marketCap": 2982337753.89,
+  "signalClose": 63.03,
+  "breakLevel": 59.94,
+  "setupArea": [
+   59.94,
+   61.69
+  ],
+  "ceiling": null,
+  "atr": 1.7457,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "main",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "BHC.TO",
+  "name": "Bausch Health Companies Inc.",
+  "pattern": "Pullback in uptrend",
+  "score": 83.1,
+  "trexScore": 71,
+  "sector": "Healthcare",
+  "currency": "CAD",
+  "marketCap": 4610965941.12,
+  "signalClose": 12.32,
+  "breakLevel": 11.73,
+  "setupArea": [
+   12.11,
+   12.65
+  ],
+  "ceiling": 12.51,
+  "atr": 0.5478,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "OSW",
+  "name": "OneSpaWorld Holdings Limited Common Shares",
+  "pattern": "Pullback in uptrend",
+  "score": 82.3,
+  "trexScore": 75,
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "marketCap": 3155306700.16,
+  "signalClose": 31.52,
+  "breakLevel": 29.88,
+  "setupArea": [
+   31.3,
+   32.21
+  ],
+  "ceiling": 32.82,
+  "atr": 0.9042,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "ELF",
+  "name": "e.l.f. Beauty Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 80.9,
+  "trexScore": 74,
+  "sector": "Consumer Defensive",
+  "currency": "USD",
+  "marketCap": 6799612349.52,
+  "signalClose": 114.96,
+  "breakLevel": 98.67,
+  "setupArea": [
+   112.42,
+   118.36
+  ],
+  "ceiling": 116.28,
+  "atr": 5.9489,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "AVPT",
+  "name": "AvePoint Inc. Class A Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 80.7,
+  "trexScore": 73,
+  "sector": "Technology",
+  "currency": "USD",
+  "marketCap": 3699450475.68,
+  "signalClose": 17.61,
+  "breakLevel": 15.44,
+  "setupArea": [
+   17.1,
+   17.81
+  ],
+  "ceiling": 19.29,
+  "atr": 0.7099,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "EXLS",
+  "name": "ExlService Holdings Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 79.4,
+  "trexScore": 73,
+  "sector": "Technology",
+  "currency": "USD",
+  "marketCap": 6672401346.75,
+  "signalClose": 44.25,
+  "breakLevel": 43.37,
+  "setupArea": [
+   43.57,
+   44.72
+  ],
+  "ceiling": 46.94,
+  "atr": 1.1446,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "XNCR",
+  "name": "Xencor Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 78.8,
+  "trexScore": 76,
+  "sector": "Healthcare",
+  "currency": "USD",
+  "marketCap": 2844754609.99,
+  "signalClose": 37.91,
+  "breakLevel": 36.51,
+  "setupArea": [
+   36.86,
+   39.0
+  ],
+  "ceiling": 43.29,
+  "atr": 2.1389,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "FIGS",
+  "name": "FIGS Inc. Class A Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 78.5,
+  "trexScore": 76,
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "marketCap": 3464735538.0,
+  "signalClose": 22.0,
+  "breakLevel": 21.23,
+  "setupArea": [
+   21.04,
+   22.12
+  ],
+  "ceiling": 23.49,
+  "atr": 1.0831,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "PLMR",
+  "name": "Palomar Holdings Inc. Common stock",
+  "pattern": "Pullback in uptrend",
+  "score": 76.4,
+  "trexScore": 77,
+  "sector": "Financial Services",
+  "currency": "USD",
+  "marketCap": 4290809777.82,
+  "signalClose": 163.18,
+  "breakLevel": 153.46,
+  "setupArea": [
+   162.71,
+   167.32
+  ],
+  "ceiling": 174.0,
+  "atr": 4.6122,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "PEB",
+  "name": "Pebblebrook Hotel Trust Common Shares of Beneficial Interest",
+  "pattern": "Pullback in uptrend",
+  "score": 72.6,
+  "trexScore": 64,
+  "sector": "Real Estate",
+  "currency": "USD",
+  "marketCap": 2424878455.09,
+  "signalClose": 21.71,
+  "breakLevel": 20.41,
+  "setupArea": [
+   21.38,
+   21.97
+  ],
+  "ceiling": 22.21,
+  "atr": 0.5907,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "IPAR",
+  "name": "Interparfums Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 71.5,
+  "trexScore": 72,
+  "sector": "Consumer Defensive",
+  "currency": "USD",
+  "marketCap": 4397707147.11,
+  "signalClose": 137.31,
+  "breakLevel": 129.41,
+  "setupArea": [
+   135.96,
+   139.95
+  ],
+  "ceiling": 142.34,
+  "atr": 3.9903,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S1_pullbacksOnly",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "OSW",
+  "name": "OneSpaWorld Holdings Limited Common Shares",
+  "pattern": "Pullback in uptrend",
+  "score": 81.0,
+  "trexScore": 75,
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "marketCap": 3155306700.16,
+  "signalClose": 31.52,
+  "breakLevel": 29.88,
+  "setupArea": [
+   31.3,
+   32.21
+  ],
+  "ceiling": 32.82,
+  "atr": 0.9042,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "EXLS",
+  "name": "ExlService Holdings Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 79.9,
+  "trexScore": 73,
+  "sector": "Technology",
+  "currency": "USD",
+  "marketCap": 6672401346.75,
+  "signalClose": 44.25,
+  "breakLevel": 43.37,
+  "setupArea": [
+   43.57,
+   44.72
+  ],
+  "ceiling": 46.94,
+  "atr": 1.1446,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "PLMR",
+  "name": "Palomar Holdings Inc. Common stock",
+  "pattern": "Pullback in uptrend",
+  "score": 76.5,
+  "trexScore": 77,
+  "sector": "Financial Services",
+  "currency": "USD",
+  "marketCap": 4290809777.82,
+  "signalClose": 163.18,
+  "breakLevel": 153.46,
+  "setupArea": [
+   162.71,
+   167.32
+  ],
+  "ceiling": 174.0,
+  "atr": 4.6122,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "BHC.TO",
+  "name": "Bausch Health Companies Inc.",
+  "pattern": "Pullback in uptrend",
+  "score": 75.7,
+  "trexScore": 71,
+  "sector": "Healthcare",
+  "currency": "CAD",
+  "marketCap": 4610965941.12,
+  "signalClose": 12.32,
+  "breakLevel": 11.73,
+  "setupArea": [
+   12.11,
+   12.65
+  ],
+  "ceiling": 12.51,
+  "atr": 0.5478,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "AVPT",
+  "name": "AvePoint Inc. Class A Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 75.4,
+  "trexScore": 73,
+  "sector": "Technology",
+  "currency": "USD",
+  "marketCap": 3699450475.68,
+  "signalClose": 17.61,
+  "breakLevel": 15.44,
+  "setupArea": [
+   17.1,
+   17.81
+  ],
+  "ceiling": 19.29,
+  "atr": 0.7099,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "VAC",
+  "name": "Marriott Vacations Worldwide Corporation Common Stock",
+  "pattern": "Breakout",
+  "score": 74.4,
+  "trexScore": 66,
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "marketCap": 4383598490.88,
+  "signalClose": 127.36,
+  "breakLevel": 114.46,
+  "setupArea": [
+   120.45,
+   125.24
+  ],
+  "ceiling": 131.34,
+  "atr": 4.7866,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "PEB",
+  "name": "Pebblebrook Hotel Trust Common Shares of Beneficial Interest",
+  "pattern": "Pullback in uptrend",
+  "score": 73.8,
+  "trexScore": 64,
+  "sector": "Real Estate",
+  "currency": "USD",
+  "marketCap": 2424878455.09,
+  "signalClose": 21.71,
+  "breakLevel": 20.41,
+  "setupArea": [
+   21.38,
+   21.97
+  ],
+  "ceiling": 22.21,
+  "atr": 0.5907,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "NWC.TO",
+  "name": "North West Company Inc.",
+  "pattern": "Breakout",
+  "score": 69.9,
+  "trexScore": 72,
+  "sector": "Consumer Defensive",
+  "currency": "CAD",
+  "marketCap": 2982337753.89,
+  "signalClose": 63.03,
+  "breakLevel": 59.94,
+  "setupArea": [
+   59.94,
+   61.69
+  ],
+  "ceiling": null,
+  "atr": 1.7457,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "AWR",
+  "name": "American States Water Company Common Stock",
+  "pattern": "Breakout",
+  "score": 69.2,
+  "trexScore": 63,
+  "sector": "Utilities",
+  "currency": "USD",
+  "marketCap": 3654821000.2,
+  "signalClose": 92.2,
+  "breakLevel": 90.74,
+  "setupArea": [
+   91.09,
+   92.62
+  ],
+  "ceiling": null,
+  "atr": 1.5298,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "PRCH",
+  "name": "Porch Group Inc. Common Stock",
+  "pattern": "Breakout",
+  "score": 66.2,
+  "trexScore": 60,
+  "sector": "Financial Services",
+  "currency": "USD",
+  "marketCap": 2674222626.42,
+  "signalClose": 23.39,
+  "breakLevel": 22.41,
+  "setupArea": [
+   22.95,
+   24.13
+  ],
+  "ceiling": null,
+  "atr": 1.1849,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S3_calmerFirst",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "BOX",
+  "name": "Box Inc. Class A Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 73.8,
+  "trexScore": 79,
+  "sector": "Technology",
+  "currency": "USD",
+  "marketCap": 6345381647.27,
+  "signalClose": 45.91,
+  "breakLevel": 43.19,
+  "setupArea": [
+   45.26,
+   47.03
+  ],
+  "ceiling": 51.09,
+  "atr": 1.7723,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "BHC.TO",
+  "name": "Bausch Health Companies Inc.",
+  "pattern": "Pullback in uptrend",
+  "score": 73.7,
+  "trexScore": 71,
+  "sector": "Healthcare",
+  "currency": "CAD",
+  "marketCap": 4610965941.12,
+  "signalClose": 12.32,
+  "breakLevel": 11.73,
+  "setupArea": [
+   12.11,
+   12.65
+  ],
+  "ceiling": 12.51,
+  "atr": 0.5478,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "AVPT",
+  "name": "AvePoint Inc. Class A Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 72.8,
+  "trexScore": 73,
+  "sector": "Technology",
+  "currency": "USD",
+  "marketCap": 3699450475.68,
+  "signalClose": 17.61,
+  "breakLevel": 15.44,
+  "setupArea": [
+   17.1,
+   17.81
+  ],
+  "ceiling": 19.29,
+  "atr": 0.7099,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "ELF",
+  "name": "e.l.f. Beauty Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 72.5,
+  "trexScore": 74,
+  "sector": "Consumer Defensive",
+  "currency": "USD",
+  "marketCap": 6799612349.52,
+  "signalClose": 114.96,
+  "breakLevel": 98.67,
+  "setupArea": [
+   112.42,
+   118.36
+  ],
+  "ceiling": 116.28,
+  "atr": 5.9489,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "OSW",
+  "name": "OneSpaWorld Holdings Limited Common Shares",
+  "pattern": "Pullback in uptrend",
+  "score": 72.0,
+  "trexScore": 75,
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "marketCap": 3155306700.16,
+  "signalClose": 31.52,
+  "breakLevel": 29.88,
+  "setupArea": [
+   31.3,
+   32.21
+  ],
+  "ceiling": 32.82,
+  "atr": 0.9042,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "XNCR",
+  "name": "Xencor Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 71.7,
+  "trexScore": 76,
+  "sector": "Healthcare",
+  "currency": "USD",
+  "marketCap": 2844754609.99,
+  "signalClose": 37.91,
+  "breakLevel": 36.51,
+  "setupArea": [
+   36.86,
+   39.0
+  ],
+  "ceiling": 43.29,
+  "atr": 2.1389,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "FIGS",
+  "name": "FIGS Inc. Class A Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 69.3,
+  "trexScore": 76,
+  "sector": "Consumer Cyclical",
+  "currency": "USD",
+  "marketCap": 3464735538.0,
+  "signalClose": 22.0,
+  "breakLevel": 21.23,
+  "setupArea": [
+   21.04,
+   22.12
+  ],
+  "ceiling": 23.49,
+  "atr": 1.0831,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "PLMR",
+  "name": "Palomar Holdings Inc. Common stock",
+  "pattern": "Pullback in uptrend",
+  "score": 68.5,
+  "trexScore": 77,
+  "sector": "Financial Services",
+  "currency": "USD",
+  "marketCap": 4290809777.82,
+  "signalClose": 163.18,
+  "breakLevel": 153.46,
+  "setupArea": [
+   162.71,
+   167.32
+  ],
+  "ceiling": 174.0,
+  "atr": 4.6122,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "IPAR",
+  "name": "Interparfums Inc. Common Stock",
+  "pattern": "Pullback in uptrend",
+  "score": 61.5,
+  "trexScore": 72,
+  "sector": "Consumer Defensive",
+  "currency": "USD",
+  "marketCap": 4397707147.11,
+  "signalClose": 137.31,
+  "breakLevel": 129.41,
+  "setupArea": [
+   135.96,
+   139.95
+  ],
+  "ceiling": 142.34,
+  "atr": 3.9903,
+  "model": "Swing Setups v1 (silent)",
+  "variant": "S4_deeperDips",
+  "results": {}
+ },
+ {
+  "signalDate": "2026-12-11",
+  "yahoo": "PEB",
+  "name": "Pebblebrook Hotel Trust Common Shares of Beneficial Interest",
+  "pattern": "Pullback in uptrend",
+  "score": 60.7,
+  "trexScore": 64,
+  "sector": "Real Estate",
+  "currency": "USD",
+  "marketCap": 2424878455.09,
+  "signalClose": 21.71,
+  "breakLevel": 20.41,
+  "setupArea": [
+   21.38,
+   21.97
+  ],
+  "ceiling": 22.21,
+  "atr": 0.5907,
   "model": "Swing Setups v1 (silent)",
   "variant": "S4_deeperDips",
   "results": {}
