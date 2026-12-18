@@ -1,4 +1,4 @@
-# TrexStocks model lab, live evidence (2026-12-17)
+# TrexStocks model lab, live evidence (2026-12-18)
 
 Research only; nothing here is shown on the site. Alternatives were pre-declared on Sep 24, 2026 (see the analysis doc, "Model lab"). Small samples mean little: wait for at least 20 graded pick days before reading anything into Swing results.
 
@@ -6,33 +6,33 @@ Research only; nothing here is shown on the site. Alternatives were pre-declared
 
 | Variant | Pick days | Picks | Graded (5d) | Avg 5d vs index | Beat index | Worked | Failed | Avg worst dip (10d) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| main | 59 | 575 | 526 | -0.25% | 49% | 26% | 45% | -7.96% |
-| S1_pullbacksOnly | 59 | 544 | 493 | -0.03% | 50% | 29% | 42% | -7.47% |
+| main | 60 | 585 | 536 | -0.28% | 49% | 25% | 45% | -7.98% |
+| S1_pullbacksOnly | 60 | 554 | 503 | -0.06% | 50% | 28% | 42% | -7.48% |
 | S2_supportiveOnly | 0 | 0 | 0 | -- | -- | -- | -- | -- |
-| S3_calmerFirst | 59 | 573 | 520 | -0.07% | 54% | 26% | 44% | -6.88% |
-| S4_deeperDips | 59 | 544 | 494 | -0.06% | 49% | 29% | 42% | -7.68% |
+| S3_calmerFirst | 60 | 583 | 530 | -0.12% | 53% | 26% | 43% | -6.86% |
+| S4_deeperDips | 60 | 554 | 504 | -0.09% | 48% | 28% | 43% | -7.68% |
 
 ## Factor monitor: next-20-day return vs the average stock, by factor group
 
-Start dates used: 7 (2026-09-30 to 2026-11-11). Q1 = lowest factor score, Q5 = highest. One start date a week; windows overlap, so treat as rough.
+Start dates used: 8 (2026-09-30 to 2026-11-18). Q1 = lowest factor score, Q5 = highest. One start date a week; windows overlap, so treat as rough.
 
 | Factor | Market | Dates | Q1 | Q2 | Q3 | Q4 | Q5 | Q5 minus Q1 | Dates Q5 beat Q1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| trexScore | US | 7 | -1.39% | +0.89% | +0.71% | +0.59% | -0.93% | +0.46% | 57% |
-| trexScore | Canada | 7 | -3.40% | +2.16% | +1.79% | +0.74% | -1.26% | +2.15% | 86% |
-| trend | US | 7 | -0.52% | +1.09% | +0.67% | -0.10% | -1.14% | -0.62% | 43% |
-| trend | Canada | 7 | -3.71% | +0.27% | +3.24% | +1.78% | -1.54% | +2.17% | 57% |
-| relStrength | US | 7 | -0.45% | +1.00% | +0.24% | +0.03% | -0.81% | -0.36% | 29% |
-| relStrength | Canada | 7 | -1.41% | +1.39% | +2.18% | +0.56% | -2.75% | -1.34% | 29% |
-| entry | US | 7 | +0.91% | +0.18% | -0.20% | -0.60% | -0.29% | -1.19% | 14% |
-| entry | Canada | 7 | -1.71% | +0.64% | -0.52% | -0.47% | +2.09% | +3.81% | 86% |
-| volume | US | 7 | -0.83% | -0.65% | +0.37% | +0.73% | +0.39% | +1.22% | 86% |
-| volume | Canada | 7 | +1.49% | +0.83% | -0.70% | -0.22% | -1.45% | -2.94% | 0% |
-| risk | US | 7 | -6.08% | +0.72% | +2.09% | +2.03% | +1.24% | +7.32% | 86% |
-| risk | Canada | 7 | -9.63% | -0.82% | +3.49% | +3.69% | +3.47% | +13.10% | 100% |
-| quality | US | 7 | -1.63% | -0.67% | +0.38% | +1.67% | +0.13% | +1.76% | 86% |
-| quality | Canada | 7 | -0.66% | +0.82% | +2.26% | +0.02% | -2.46% | -1.80% | 43% |
-| value | US | 7 | -0.71% | +0.71% | +1.47% | +0.90% | +0.66% | +1.37% | 71% |
-| value | Canada | 7 | +3.60% | +0.86% | +0.44% | +0.37% | -2.87% | -6.47% | 0% |
-| growth | US | 7 | +0.73% | +2.47% | +1.64% | -0.04% | -4.44% | -5.17% | 14% |
-| growth | Canada | 7 | +2.19% | +1.54% | +0.54% | +0.66% | -2.94% | -5.13% | 0% |
+| trexScore | US | 8 | -0.78% | +0.86% | +0.54% | +0.27% | -1.00% | -0.22% | 50% |
+| trexScore | Canada | 8 | -3.03% | +2.17% | +1.66% | +0.37% | -1.15% | +1.88% | 88% |
+| trend | US | 8 | +0.09% | +0.99% | +0.36% | -0.42% | -1.01% | -1.10% | 38% |
+| trend | Canada | 8 | -3.26% | +0.52% | +2.59% | +1.50% | -1.32% | +1.93% | 62% |
+| relStrength | US | 8 | +0.09% | +0.93% | +0.00% | -0.27% | -0.74% | -0.84% | 25% |
+| relStrength | Canada | 8 | -1.34% | +1.61% | +1.82% | +0.33% | -2.45% | -1.11% | 38% |
+| entry | US | 8 | +0.94% | +0.17% | -0.19% | -0.54% | -0.39% | -1.33% | 12% |
+| entry | Canada | 8 | -1.46% | +0.45% | -0.70% | -0.22% | +1.96% | +3.42% | 88% |
+| volume | US | 8 | -0.79% | -0.81% | +0.25% | +0.72% | +0.62% | +1.42% | 88% |
+| volume | Canada | 8 | +1.25% | +0.87% | -0.77% | -0.12% | -1.25% | -2.50% | 12% |
+| risk | US | 8 | -4.56% | +0.96% | +1.64% | +1.43% | +0.52% | +5.08% | 75% |
+| risk | Canada | 8 | -8.12% | -0.41% | +2.93% | +3.07% | +2.69% | +10.81% | 88% |
+| quality | US | 8 | -1.33% | -0.50% | +0.24% | +1.31% | +0.18% | +1.51% | 75% |
+| quality | Canada | 8 | -0.41% | +0.53% | +1.80% | +0.18% | -2.11% | -1.70% | 38% |
+| value | US | 8 | -0.54% | +0.43% | +0.96% | +0.51% | +0.43% | +0.97% | 62% |
+| value | Canada | 8 | +3.54% | +0.79% | +0.26% | +0.15% | -2.61% | -6.14% | 0% |
+| growth | US | 8 | +0.40% | +1.87% | +1.20% | -0.00% | -3.58% | -3.98% | 25% |
+| growth | Canada | 8 | +2.02% | +1.33% | +0.63% | +0.40% | -2.56% | -4.58% | 0% |
