@@ -13181,6 +13181,11 @@
     "return": 0.0245,
     "bench": 0.0322,
     "excess": -0.0077
+   },
+   "4w": {
+    "return": -0.0225,
+    "bench": 0.0328,
+    "excess": -0.0554
    }
   },
   "pickDayClose": 356.25,
@@ -13211,6 +13216,11 @@
     "return": -0.0278,
     "bench": 0.0322,
     "excess": -0.06
+   },
+   "4w": {
+    "return": -0.0885,
+    "bench": 0.0328,
+    "excess": -0.1213
    }
   },
   "pickDayClose": 112.41,
@@ -13241,6 +13251,11 @@
     "return": 0.0227,
     "bench": 0.0322,
     "excess": -0.0095
+   },
+   "4w": {
+    "return": -0.0664,
+    "bench": 0.0328,
+    "excess": -0.0992
    }
   },
   "pickDayClose": 106.62,
@@ -13271,6 +13286,11 @@
     "return": 0.006,
     "bench": 0.0451,
     "excess": -0.0391
+   },
+   "4w": {
+    "return": -0.0259,
+    "bench": 0.0681,
+    "excess": -0.094
    }
   },
   "pickDayClose": 79.3,
@@ -13301,6 +13321,11 @@
     "return": 0.0708,
     "bench": 0.0451,
     "excess": 0.0257
+   },
+   "4w": {
+    "return": 0.2849,
+    "bench": 0.0681,
+    "excess": 0.2168
    }
   },
   "pickDayClose": 24.78,
@@ -13331,6 +13356,11 @@
     "return": 0.0327,
     "bench": 0.0451,
     "excess": -0.0124
+   },
+   "4w": {
+    "return": -0.023,
+    "bench": 0.0681,
+    "excess": -0.0911
    }
   },
   "pickDayClose": 89.08,
@@ -13646,6 +13676,11 @@
     "return": 0.0204,
     "bench": 0.0213,
     "excess": -0.0009
+   },
+   "4w": {
+    "return": -0.0057,
+    "bench": 0.0215,
+    "excess": -0.0272
    }
   },
   "pickDayClose": 130.25,
@@ -13676,6 +13711,11 @@
     "return": 0.0385,
     "bench": 0.0213,
     "excess": 0.0172
+   },
+   "4w": {
+    "return": 0.0563,
+    "bench": 0.0215,
+    "excess": 0.0348
    }
   },
   "pickDayClose": 20.79,
@@ -13706,6 +13746,11 @@
     "return": 0.008,
     "bench": 0.0213,
     "excess": -0.0133
+   },
+   "4w": {
+    "return": 0.0076,
+    "bench": 0.0215,
+    "excess": -0.0139
    }
   },
   "pickDayClose": 23.36,
@@ -17236,6 +17281,11 @@
     "return": -0.0219,
     "bench": -0.0306,
     "excess": 0.0087
+   },
+   "1w": {
+    "return": 0.0069,
+    "bench": 0.0335,
+    "excess": -0.0266
    }
   },
   "pickDayClose": 75.9,
@@ -17261,6 +17311,11 @@
     "return": -0.0241,
     "bench": -0.0306,
     "excess": 0.0065
+   },
+   "1w": {
+    "return": 0.0082,
+    "bench": 0.0335,
+    "excess": -0.0253
    }
   },
   "pickDayClose": 109.37,
@@ -17286,6 +17341,11 @@
     "return": -0.0414,
     "bench": -0.0306,
     "excess": -0.0108
+   },
+   "1w": {
+    "return": -0.0486,
+    "bench": 0.0335,
+    "excess": -0.0821
    }
   },
   "pickDayClose": 63.35,
@@ -17311,6 +17371,11 @@
     "return": -0.022,
     "bench": -0.0304,
     "excess": 0.0084
+   },
+   "1w": {
+    "return": -0.0092,
+    "bench": 0.0498,
+    "excess": -0.059
    }
   },
   "pickDayClose": 474.83,
@@ -17336,6 +17401,11 @@
     "return": 0.0291,
     "bench": -0.0304,
     "excess": 0.0595
+   },
+   "1w": {
+    "return": 0.0085,
+    "bench": 0.0498,
+    "excess": -0.0413
    }
   },
   "pickDayClose": 37.5,
@@ -17361,6 +17431,11 @@
     "return": -0.0789,
     "bench": -0.0304,
     "excess": -0.0485
+   },
+   "1w": {
+    "return": -0.025,
+    "bench": 0.0498,
+    "excess": -0.0748
    }
   },
   "pickDayClose": 150.39,
@@ -17386,6 +17461,11 @@
     "return": -0.016,
     "bench": -0.0131,
     "excess": -0.0029
+   },
+   "1w": {
+    "return": 0.0384,
+    "bench": 0.0081,
+    "excess": 0.0303
    }
   },
   "pickDayClose": 93.04,
@@ -17411,6 +17491,11 @@
     "return": 0.0267,
     "bench": -0.0131,
     "excess": 0.0398
+   },
+   "1w": {
+    "return": 0.0366,
+    "bench": 0.0081,
+    "excess": 0.0285
    }
   },
   "pickDayClose": 13.34,
@@ -17436,6 +17521,11 @@
     "return": 0.0224,
     "bench": -0.0131,
     "excess": 0.0355
+   },
+   "1w": {
+    "return": 0.0527,
+    "bench": 0.0081,
+    "excess": 0.0446
    }
   },
   "pickDayClose": 235.0,
@@ -18131,7 +18221,13 @@
   "entryPrice": 1022.35,
   "bench": "^GSPC",
   "benchEntry": 7247.36,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": 0.0073,
+    "bench": 0.0141,
+    "excess": -0.0067
+   }
+  },
   "pickDayClose": 1029.9,
   "adjRatio": 0.9927,
   "benchAdjRatio": 0.9926
@@ -18150,7 +18246,13 @@
   "entryPrice": 128.51,
   "bench": "^GSPC",
   "benchEntry": 7247.36,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": 0.0173,
+    "bench": 0.0141,
+    "excess": 0.0032
+   }
+  },
   "pickDayClose": 129.12,
   "adjRatio": 0.9953,
   "benchAdjRatio": 0.9926
@@ -18169,7 +18271,13 @@
   "entryPrice": 99.26,
   "bench": "^GSPC",
   "benchEntry": 7247.36,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": 0.0051,
+    "bench": 0.0141,
+    "excess": -0.0089
+   }
+  },
   "pickDayClose": 99.47,
   "adjRatio": 0.9979,
   "benchAdjRatio": 0.9926
@@ -18188,7 +18296,13 @@
   "entryPrice": 225.9,
   "bench": "^IXIC",
   "benchEntry": 24579.83,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": -0.0126,
+    "bench": 0.0178,
+    "excess": -0.0304
+   }
+  },
   "pickDayClose": 224.49,
   "adjRatio": 1.0063,
   "benchAdjRatio": 0.9876
@@ -18207,7 +18321,13 @@
   "entryPrice": 270.41,
   "bench": "^IXIC",
   "benchEntry": 24579.83,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": -0.0092,
+    "bench": 0.0178,
+    "excess": -0.027
+   }
+  },
   "pickDayClose": 270.75,
   "adjRatio": 0.9987,
   "benchAdjRatio": 0.9876
@@ -18226,7 +18346,13 @@
   "entryPrice": 26.23,
   "bench": "^IXIC",
   "benchEntry": 24579.83,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": -0.0168,
+    "bench": 0.0178,
+    "excess": -0.0346
+   }
+  },
   "pickDayClose": 26.67,
   "adjRatio": 0.9835,
   "benchAdjRatio": 0.9876
@@ -18245,7 +18371,13 @@
   "entryPrice": 94.33,
   "bench": "^GSPTSE",
   "benchEntry": 34773.08,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": 0.0147,
+    "bench": 0.0053,
+    "excess": 0.0094
+   }
+  },
   "pickDayClose": 95.19,
   "adjRatio": 0.991,
   "benchAdjRatio": 0.9998
@@ -18264,7 +18396,13 @@
   "entryPrice": 245.7,
   "bench": "^GSPTSE",
   "benchEntry": 34773.08,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": 0.0155,
+    "bench": 0.0053,
+    "excess": 0.0102
+   }
+  },
   "pickDayClose": 239.01,
   "adjRatio": 1.028,
   "benchAdjRatio": 0.9998
@@ -18283,7 +18421,13 @@
   "entryPrice": 23.52,
   "bench": "^GSPTSE",
   "benchEntry": 34773.08,
-  "results": {},
+  "results": {
+   "1d": {
+    "return": -0.0022,
+    "bench": 0.0053,
+    "excess": -0.0075
+   }
+  },
   "pickDayClose": 23.5,
   "adjRatio": 1.0009,
   "benchAdjRatio": 0.9998
@@ -18302,7 +18446,10 @@
   "entryPrice": 656.25,
   "bench": "^GSPC",
   "benchEntry": 7338.71,
-  "results": {}
+  "results": {},
+  "pickDayClose": 658.99,
+  "adjRatio": 0.9958,
+  "benchAdjRatio": 0.9986
  },
  {
   "date": "2026-12-21",
@@ -18318,7 +18465,10 @@
   "entryPrice": 87.01,
   "bench": "^GSPC",
   "benchEntry": 7338.71,
-  "results": {}
+  "results": {},
+  "pickDayClose": 87.5,
+  "adjRatio": 0.9944,
+  "benchAdjRatio": 0.9986
  },
  {
   "date": "2026-12-21",
@@ -18334,7 +18484,10 @@
   "entryPrice": 32.28,
   "bench": "^GSPC",
   "benchEntry": 7338.71,
-  "results": {}
+  "results": {},
+  "pickDayClose": 32.26,
+  "adjRatio": 1.0006,
+  "benchAdjRatio": 0.9986
  },
  {
   "date": "2026-12-21",
@@ -18350,7 +18503,10 @@
   "entryPrice": 405.27,
   "bench": "^IXIC",
   "benchEntry": 24966.447,
-  "results": {}
+  "results": {},
+  "pickDayClose": 401.12,
+  "adjRatio": 1.0103,
+  "benchAdjRatio": 0.998
  },
  {
   "date": "2026-12-21",
@@ -18366,7 +18522,10 @@
   "entryPrice": 104.73,
   "bench": "^IXIC",
   "benchEntry": 24966.447,
-  "results": {}
+  "results": {},
+  "pickDayClose": 103.68,
+  "adjRatio": 1.0101,
+  "benchAdjRatio": 0.998
  },
  {
   "date": "2026-12-21",
@@ -18382,7 +18541,10 @@
   "entryPrice": 38.02,
   "bench": "^IXIC",
   "benchEntry": 24966.447,
-  "results": {}
+  "results": {},
+  "pickDayClose": 38.32,
+  "adjRatio": 0.9922,
+  "benchAdjRatio": 0.998
  },
  {
   "date": "2026-12-21",
@@ -18398,7 +18560,10 @@
   "entryPrice": 68.34,
   "bench": "^GSPTSE",
   "benchEntry": 34768.0,
-  "results": {}
+  "results": {},
+  "pickDayClose": 69.05,
+  "adjRatio": 0.9897,
+  "benchAdjRatio": 0.9946
  },
  {
   "date": "2026-12-21",
@@ -18414,7 +18579,10 @@
   "entryPrice": 73.11,
   "bench": "^GSPTSE",
   "benchEntry": 34768.0,
-  "results": {}
+  "results": {},
+  "pickDayClose": 73.39,
+  "adjRatio": 0.9962,
+  "benchAdjRatio": 0.9946
  },
  {
   "date": "2026-12-21",
@@ -18430,6 +18598,9 @@
   "entryPrice": 62.94,
   "bench": "^GSPTSE",
   "benchEntry": 34768.0,
-  "results": {}
+  "results": {},
+  "pickDayClose": 63.29,
+  "adjRatio": 0.9945,
+  "benchAdjRatio": 0.9946
  }
 ]
